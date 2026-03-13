@@ -1,0 +1,1 @@
+import{V as s,W as o,X as t,Y as n}from"./index-BdJcnRd7.js";const r=(s,o)=>{const t=s.__vccOpts||s;for(const[n,r]of o)t[n]=r;return t};function a(s,o){return"string"==typeof s?o:s}const c=(n=>(r,a=t())=>{!s&&o(n,r,a)})(n);export{r as _,c as o,a as r};
